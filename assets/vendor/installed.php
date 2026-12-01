@@ -22,7 +22,7 @@
   ),
   'hash-wasm' => 
   array (
-    'version' => '4.12.0',
+    'version' => '4.13.0',
     'dependencies' => 
     array (
     ),

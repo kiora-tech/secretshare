@@ -33,7 +33,7 @@ return [
     'pages/respond' => ['path' => './assets/js/pages/respond.js', 'entrypoint' => true],
     'pages/inbox' => ['path' => './assets/js/pages/inbox.js', 'entrypoint' => true],
     '@noble/post-quantum/hybrid.js' => ['version' => '0.7.1'],
-    'hash-wasm' => ['version' => '4.12.0'],
+    'hash-wasm' => ['version' => '4.13.0'],
     '@noble/curves/abstract/edwards.js' => ['version' => '2.4.0'],
     '@noble/curves/abstract/montgomery.js' => ['version' => '2.4.0'],
     '@noble/curves/abstract/weierstrass.js' => ['version' => '2.4.0'],

@@ -7,18 +7,18 @@
         "php": ">=8.4",
         "ext-ctype": "*",
         "ext-iconv": "*",
-        "doctrine/dbal": "^4.3",
-        "doctrine/doctrine-bundle": "^3.2",
+        "doctrine/dbal": "^4.6",
+        "doctrine/doctrine-bundle": "^3.4.2",
         "doctrine/doctrine-migrations-bundle": "^4.0",
         "symfony/asset": "8.1.*",
         "symfony/asset-mapper": "8.1.*",
         "symfony/clock": "8.1.*",
         "symfony/console": "8.1.*",
         "symfony/dotenv": "8.1.*",
-        "symfony/flex": "^2",
+        "symfony/flex": "^2.12",
         "symfony/framework-bundle": "8.1.*",
         "symfony/http-client": "8.1.*",
-        "symfony/lock": "^8.1",
+        "symfony/lock": "^8.1.12",
         "symfony/monolog-bundle": "^4.0",
         "symfony/rate-limiter": "8.1.*",
         "symfony/runtime": "8.1.*",
@@ -26,8 +26,8 @@
         "symfony/uid": "8.1.*",
         "symfony/validator": "8.1.*",
         "symfony/yaml": "8.1.*",
-        "twig/extra-bundle": "^2.12|^3.0",
-        "twig/twig": "^2.12|^3.0"
+        "twig/extra-bundle": "^2.12|^3.31",
+        "twig/twig": "^2.12|^3.31.1"
     },
     "config": {
         "allow-plugins": {
@@ -83,9 +83,9 @@
         }
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3",
-        "phpstan/phpstan": "^2",
-        "phpunit/phpunit": "^13.4",
+        "friendsofphp/php-cs-fixer": "^3.95.32",
+        "phpstan/phpstan": "^2.3.7",
+        "phpunit/phpunit": "^13.4.8",
         "symfony/browser-kit": "8.1.*",
         "symfony/css-selector": "8.1.*"
     }
