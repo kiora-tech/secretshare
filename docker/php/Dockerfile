@@ -26,7 +26,7 @@ COPY docker/php/www.conf /usr/local/etc/php-fpm.d/www.conf
 FROM base AS dev
 
 RUN apk add --no-cache git
-COPY --from=composer:2@sha256:b6dcd72ca98fa19d0e5b8476de179859704891fad06dd9e0b96833d4c430a5fc /usr/bin/composer /usr/bin/composer
+COPY --from=composer:2@sha256:e9b7acaf51666397cca0df2e570b7e1bf01a3bb8154737244025b6e215baaa0e /usr/bin/composer /usr/bin/composer
 RUN chown -R symfony:symfony /var/www/html
 USER symfony
 EXPOSE 9000
