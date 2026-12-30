@@ -37,7 +37,7 @@ x-no-fpm-healthcheck: &no-fpm-healthcheck
 
 services:
   migrations:
-    image: registry.kiora.tech/kiora/secretshare_php:20261024-dd10d993b09d@sha256:7ce378217e5e97098daf256fdaf319e4628dfb44d406e2882a5d7166a7837355
+    image: registry.kiora.tech/kiora/secretshare_php:20261230-30606bcaf26a@sha256:be93e04eaa5771f5c21c3235e6735e3c86c0cb05194eba5e69ca64240449821d
     command: ["php", "bin/console", "doctrine:migrations:migrate", "--no-interaction", "--allow-no-migration"]
     environment: *app-env
     networks: [secretshare]
@@ -50,7 +50,7 @@ services:
         max_attempts: 10
 
   php:
-    image: registry.kiora.tech/kiora/secretshare_php:20261024-dd10d993b09d@sha256:7ce378217e5e97098daf256fdaf319e4628dfb44d406e2882a5d7166a7837355
+    image: registry.kiora.tech/kiora/secretshare_php:20261230-30606bcaf26a@sha256:be93e04eaa5771f5c21c3235e6735e3c86c0cb05194eba5e69ca64240449821d
     environment: *app-env
     networks: [secretshare]
     healthcheck:
@@ -68,7 +68,7 @@ services:
 
   # Efface les secrets expirés toutes les cinq minutes. Un seul exemplaire.
   scheduler:
-    image: registry.kiora.tech/kiora/secretshare_php:20261024-dd10d993b09d@sha256:7ce378217e5e97098daf256fdaf319e4628dfb44d406e2882a5d7166a7837355
+    image: registry.kiora.tech/kiora/secretshare_php:20261230-30606bcaf26a@sha256:be93e04eaa5771f5c21c3235e6735e3c86c0cb05194eba5e69ca64240449821d
     command: ["sh", "-c", "while true; do php bin/console app:purge --no-interaction || true; sleep 300; done"]
     environment: *app-env
     networks: [secretshare]
@@ -81,7 +81,7 @@ services:
         delay: 10s
 
   nginx:
-    image: registry.kiora.tech/kiora/secretshare_nginx:20261024-dd10d993b09d@sha256:24f5334dd54f3a6967ec0c652d0fb6d42e55d41d877ee56d80aa53075577fe1a
+    image: registry.kiora.tech/kiora/secretshare_nginx:20261230-30606bcaf26a@sha256:ff511f7cf1edf3d0ca39aed54232c8be68280d71d230dcbdcaf4cb5a236c0d93
     networks: [secretshare]
     ports:
       - "${APP_PORT:-8115}:80"
